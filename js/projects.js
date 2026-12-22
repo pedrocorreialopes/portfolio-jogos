@@ -116,7 +116,7 @@ const PROJECTS = [
   },
   {
     id: 'pinball', name: 'New Pinball', cat: 'Jogos Clássicos', groups: ['classicos', 'raciocinio'],
-    url: GH + 'new-pinball/', glyph: 'fa-solid fa-person-pinball', palette: 'cat-classicos',
+    url: GH + 'new-pinball/', glyph: 'fa-regular fa-pinball', palette: 'cat-classicos',
     desc: 'O clássico jogo Pinball, semelhante à versão original do Windows.',
     long: 'Implementação do Pinball, com as tarefas relativas ao mesmo.',
     highlights: ['Tabuleiro digital', 'Detecção de vitória', 'Partidas rápidas']
