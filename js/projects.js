@@ -116,7 +116,7 @@ const PROJECTS = [
   },
   {
     id: 'pinball', name: 'Pinball', cat: 'Jogos Clássicos', groups: ['classicos', 'raciocinio'],
-    url: GH + 'pinball/', glyph: 'fa-solid fa-hashtag', palette: 'cat-classicos',
+    url: GH + 'pinball/', glyph: 'fa-solid fa-person-pinball', palette: 'cat-classicos',
     desc: 'O clássico jogo Pinball, semelhante à versão original do Windows.',
     long: 'Implementação do Pinball, com as tarefas relativas ao mesmo.',
     highlights: ['Tabuleiro digital', 'Detecção de vitória', 'Partidas rápidas']
@@ -285,7 +285,7 @@ const PROJECTS = [
   },
   {
     id: 'topgear-championship', name: 'Top Gear Racing Championship', cat: 'Arcade & Simuladores', groups: ['arcade'],
-    url: GH + 'topgear-racing-championship/', glyph: 'fa-solid fa-car-side', palette: 'cat-arcade',
+    url: GH + 'topgear-racing-championship/', glyph: 'fa-solid fa-flag-checkered', palette: 'cat-arcade',
     desc: 'Simule um campeonato de corridas de carro.',
     long: 'Jogo de corrida com controle lateral, obstáculos progressivos e foco em reflexo e concentração.',
     highlights: ['Controle lateral', 'Obstáculos progressivos', 'Reflexo']
