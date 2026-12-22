@@ -115,6 +115,13 @@ const PROJECTS = [
     highlights: ['Tabuleiro digital', 'Detecção de vitória', 'Partidas rápidas']
   },
   {
+    id: 'pinball', name: 'Pinball', cat: 'Jogos Clássicos', groups: ['classicos', 'raciocinio'],
+    url: GH + 'pinball/', glyph: 'fa-solid fa-hashtag', palette: 'cat-classicos',
+    desc: 'O clássico jogo Pinball, semelhante à versão original do Windows.',
+    long: 'Implementação do Pinball, com as tarefas relativas ao mesmo.',
+    highlights: ['Tabuleiro digital', 'Detecção de vitória', 'Partidas rápidas']
+  },
+  {
     id: 'jogoforca', name: 'Jogo da Forca', cat: 'Jogos Clássicos', groups: ['classicos', 'educacao'],
     url: GH + 'jogoforca/', glyph: 'fa-solid fa-gavel', palette: 'cat-classicos',
     desc: 'Descubra a palavra letra por letra antes que as tentativas acabem. Clássico absoluto das salas de aula.',
