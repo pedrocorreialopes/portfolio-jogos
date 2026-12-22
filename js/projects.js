@@ -277,7 +277,7 @@ const PROJECTS = [
     highlights: ['Controle lateral', 'Obstáculos progressivos', 'Reflexo']
   },
   {
-    id: 'topgear-championship', name: 'Corrida de Carros', cat: 'Arcade & Simuladores', groups: ['arcade'],
+    id: 'topgear-championship', name: 'Top Gear Racing Championship', cat: 'Arcade & Simuladores', groups: ['arcade'],
     url: GH + 'topgear-racing-championship/', glyph: 'fa-solid fa-car-side', palette: 'cat-arcade',
     desc: 'Simule um campeonato de corridas de carro.',
     long: 'Jogo de corrida com controle lateral, obstáculos progressivos e foco em reflexo e concentração.',
