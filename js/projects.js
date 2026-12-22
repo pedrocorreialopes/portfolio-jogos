@@ -277,6 +277,13 @@ const PROJECTS = [
     highlights: ['Controle lateral', 'Obstáculos progressivos', 'Reflexo']
   },
   {
+    id: 'topgear-championship', name: 'Corrida de Carros', cat: 'Arcade & Simuladores', groups: ['arcade'],
+    url: GH + 'topgear-championship/', glyph: 'fa-solid fa-car-side', palette: 'cat-arcade',
+    desc: 'Simule um campeonato de corridas de carro.',
+    long: 'Jogo de corrida com controle lateral, obstáculos progressivos e foco em reflexo e concentração.',
+    highlights: ['Controle lateral', 'Obstáculos progressivos', 'Reflexo']
+  },
+  {
     id: 'pixeldash', name: 'Pixel Dash', cat: 'Arcade & Simuladores', groups: ['arcade'],
     url: GH + 'pixeldash/', glyph: 'fa-solid fa-bolt', palette: 'cat-arcade',
     desc: 'Arcade de ritmo acelerado com estética pixel, baseado em reflexo e timing.',
